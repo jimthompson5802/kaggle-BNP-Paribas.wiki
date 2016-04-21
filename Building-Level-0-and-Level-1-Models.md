@@ -24,9 +24,10 @@ Some key required R packages:
 * [data.table](https://cran.r-project.org/web/packages/data.table/index.html)
 * [xgboost](https://cran.r-project.org/web/packages/xgboost/index.html)
 * [gbm](https://cran.r-project.org/web/packages/gbm/index.html)
+* [nnet](https://cran.r-project.org/web/packages/nnet/index.html)
 
 ## Run-time Environment Consideration
-The models contained in this repo were developed and test on Mac OS 10.10.  To reduce processing time for training and generating predictions, R's parallel processing capabilities, as implemented in the doMC package, were used.  doMC is supported only on a UNIX/Linux operating system.  For Windows the processes will run but only in single-thread mode.  It is possible to get parallel processing on Windows with the doSNOW package and minor source code changes.
+The models contained in this repo were developed and test on Mac OS 10.10.  To reduce processing time for training and generating predictions, R's parallel processing capabilities, as implemented in the [doMC](https://cran.r-project.org/web/packages/doMC/index.html) package, were used.  doMC is supported only on a UNIX/Linux operating system.  For Windows the processes will run but only in single-thread mode.  It is possible to get parallel processing on Windows with the [doSNOW](https://cran.r-project.org/web/packages/doSNOW/index.html) package and minor source code changes.
 
 ## Process for Building Level 0 Models
 * Each module in this directory is dependent on a variable called WORK.DIR. Ensure this variable is set to the directory that the module is contained in. For example, if module train_model.R is in the L0_gbm21 directory, then `WORK.DIR <- ./src/L0_gbm21`.
