@@ -10,9 +10,8 @@
 |xtc11 |All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999  |
 |xtc21|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999    |
 |xtc31|Feature set based on Rscipt w/ one synthetic feature, Categorical represented as integers,numeric NA set to -999 |
-|xtc51|  |
+|xtc51|Numeric features with low correlation, number attributes set to raw values, NA set to -999,Boruta selected character attributes set as one-hot encoding |
 |xgb21|  |
 |xbg31|  |
-
 
 
