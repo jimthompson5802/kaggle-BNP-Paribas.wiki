@@ -1,13 +1,13 @@
 # Model Building Process
 
 ## Pre-requisites
-Data derived in these scripts are required for building models:
+Data derived in these scripts are required for building models
 
 | Script | Generated Data|
---------------------------
-|./eda/determine_data_types.R| |
-| ./eda/extract_data_for_profiling.R| |
-|./eda/boruta_feature_analysis2.Rmd| |
+|--------|---------------|
+| ./eda/determine_data_types.R|  |
+| ./eda/extract_data_for_profiling.R|  |
+| ./eda/boruta_feature_analysis2.Rmd|  |
 | ./eda/extract_center_scale.R| |
 | ./eda/extract_factor_levels.R| |
 |./edaextract_low_correlated_variables.R| |
