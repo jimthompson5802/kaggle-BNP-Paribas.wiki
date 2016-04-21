@@ -40,4 +40,6 @@ These instructions assumes the current working directory is set to the root dire
 1. ./src/L1_xgb11/train_model.R
 2. ./src/L1_xgb11/create_submission.R
 
-
+### Create Predictions to be Submitted to Kaggle
+1. ./src/L2_geom/create_submission.R
+2. Submit the ./src/L2_geom/submission.csv to Kaggle for scoring
