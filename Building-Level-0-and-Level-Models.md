@@ -15,7 +15,7 @@
 ## Sequence for Building the Overall Model
 These instructions assumes the current working directory is set to the root directory of this project, i.e., the directory that contains the *src*, *data*, *ede* sub-directories.  Further the Kaggle training and test data sets have been downloaded in the *data* sub-directory.
 
-## Sequence To build the Level 0 and Level 1 Models
+## Sequence To Train Level 0 and Level 1 Models and Create Predictions to be Submitted to Kaggle
 ### Level 0 Models
 1. ./src/L0_gbm21/create_level1_features.R
 2. ./src/L0_gbm21/train_model.R
