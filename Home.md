@@ -3,19 +3,19 @@
 ![](https://github.com/jimthompson5802/kaggle-BNP-Paribas/blob/master/model_results/figures/LogicalArchitecture.png)
 
 # Level 0 Models
-|Level 0 Model | Feature Set|
-|--------------|------------|
-|gbm21 |Features selected from expanded Boruta analysis,character attributes set as factor level numbers  |
-|gbm41|Features selected from expanded Boruta analysis, numeric attributes set to raw values, NA set to -999,character attributes set one-hot encoding  |
-|xtc11 |All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999  |
-|xtc21|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999    |
-|xtc31|Feature set based on Rscipt w/ one synthetic feature, Categorical represented as integers,numeric NA set to -999 |
-|xtc51|Numeric features with low correlation, number attributes set to raw values, NA set to -999,Boruta selected character attributes set as one-hot encoding |
-|xgb21|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999   |
-|xbg31|Features selected from expanded Boruta analysis, character attributes set as factor level numbers, set numeric NA to -999  |
+|Level 0 Model |Algorithm |Feature Set|
+|--------------|----------|----------|
+|gbm21|Gradient Boosted Tree |Features selected from expanded Boruta analysis,character attributes set as factor level numbers  |
+|gbm41|Gradient Boosted Tree|Features selected from expanded Boruta analysis, numeric attributes set to raw values, NA set to -999,character attributes set one-hot encoding  |
+|xtc11 |Extra Tree Classifier|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999  |
+|xtc21|Extra Tree Classifier|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999    |
+|xtc31|Extra Tree ClassifierFeature set based on Rscipt w/ one synthetic feature, Categorical represented as integers,numeric NA set to -999 |
+|xtc51|Extra Tree Classifier|Numeric features with low correlation, number attributes set to raw values, NA set to -999,Boruta selected character attributes set as one-hot encoding |
+|xgb21|Extreme Gradient Boosting|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999   |
+|xbg31|Extreme Gradient Boosting|Features selected from expanded Boruta analysis, character attributes set as factor level numbers, set numeric NA to -999  |
 
 # Level 1 Models
-Features for this level are the predicted Class 1 probabilities from Level 0.
+Features for this level are the predicted Class 1 probabilities from Level 0.  Two Level 1 models are nnet11 and xgb11.
 
 # Level 2 Model
 Features for this level are the predicted Class 1 probabilities from Level 1.  Level 1 probabilities are combined via weighted geometric mean.  Weights were determined by trial and error.
