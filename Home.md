@@ -15,7 +15,7 @@
 |xbg31|Extreme Gradient Boosting|Features selected from expanded Boruta analysis, character attributes set as factor level numbers, set numeric NA to -999  |
 
 # Level 1 Models
-Features for this level are the predicted Class 1 probabilities from Level 0.  Two Level 1 models are nnet11 and xgb11.
+Features for this level are the predicted Class 1 probabilities from Level 0.  Two Level 1 models are nnet11 (Neural Network) and xgb11 (Extreme Gradient Boosting).
 
 # Level 2 Model
 Features for this level are the predicted Class 1 probabilities from Level 1.  Level 1 probabilities are combined via weighted geometric mean.  Weights were determined by trial and error.
