@@ -9,7 +9,7 @@
 |gbm41|Gradient Boosted Tree|Features selected from expanded Boruta analysis, numeric attributes set to raw values, NA set to -999,character attributes set one-hot encoding  |
 |xtc11 |Extra Tree Classifier|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999  |
 |xtc21|Extra Tree Classifier|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999    |
-|xtc31|Extra Tree ClassifierFeature set based on Rscipt w/ one synthetic feature, Categorical represented as integers,numeric NA set to -999 |
+|xtc31|Extra Tree Classifier|Feature set based on Rscipt w/ one synthetic feature, Categorical represented as integers,numeric NA set to -999 |
 |xtc51|Extra Tree Classifier|Numeric features with low correlation, number attributes set to raw values, NA set to -999,Boruta selected character attributes set as one-hot encoding |
 |xgb21|Extreme Gradient Boosting|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999   |
 |xbg31|Extreme Gradient Boosting|Features selected from expanded Boruta analysis, character attributes set as factor level numbers, set numeric NA to -999  |
