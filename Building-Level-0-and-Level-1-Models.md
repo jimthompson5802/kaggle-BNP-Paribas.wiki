@@ -16,6 +16,8 @@ Data derived in these scripts are required for building models
 
 Note: Data created by these scripts have been added to the GitHub repository and can be found in the **data** sub-directory.
 
+Modify the variable **PYTHON_COMMAND** in **./src/CommonFunctions.R** to point to the location of your Anaconda Python installation.
+
 ## Process for Building Level 0 Models
 * Each module in this directory is dependent on a variable called WORK.DIR. Ensure this variable is set to the directory that the module is contained in. For example, if module train_model.R is in the L0_gbm21 directory, then WORK.DIR <- "./src/L0_gbm21".
 * Specify model specific hyper-parameters in file model_parameters.R. Hyper-paraemters are determined by a separate procedure. Note: for Python model ("xtc") the hyper-parameters are specified in the module train_model.py.
