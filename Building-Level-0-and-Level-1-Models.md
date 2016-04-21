@@ -7,14 +7,12 @@ Data derived in these scripts are required for building models
 
 | Script | Generated Data|
 |--------|---------------|
-| ./eda/determine_data_types.R|  |
-| ./eda/extract_data_for_profiling.R|  |
-| ./eda/boruta_feature_analysis2.Rmd|  |
-| ./eda/extract_center_scale.R| |
-| ./eda/extract_factor_levels.R| |
-|./edaextract_low_correlated_variables.R| |
-| ./eda/extract_median_values.R| |
-|./munge/create_folds.R| |
+| ./eda/determine_data_types.R|./data/attr_data_types.RData  |
+| ./eda/boruta_feature_analysis2.Rmd|./data/boruta_feature_analysis2.RData|
+| ./eda/extract_center_scale_values.R|./data/center_scale_parms.RData |
+| ./eda/extract_factor_levels.R|./data/factor_levels.RData |
+|./edaextract_low_correlated_variables.R|./data/low_correlated_vars.RData |
+|./munge/create_folds.R|./data/fold_specification.RData |
 
 Note: Data created by these scripts have been added to the GitHub repository and can be found in the **data** sub-directory.
 
