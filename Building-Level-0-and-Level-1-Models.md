@@ -7,7 +7,7 @@
 * (Optional) Run create_submission.R to generate predictions from the Kaggle test data set.  These predictions can be submitted to Kaggle to baseline the specific model performance.
 
 ## Process for Building Level 1 Models
-*Each module in this directory is dependent on a variable called WORK.DIR. Ensure this variable is set to the directory that the module is contained in. For example, if module train_model.R is in the L1_nnet11 directory, then WORK.DIR <- "./src/L1_nnet11".
+* Each module in this directory is dependent on a variable called WORK.DIR. Ensure this variable is set to the directory that the module is contained in. For example, if module train_model.R is in the L1_nnet11 directory, then WORK.DIR <- "./src/L1_nnet11".
 * Run train_model.R. This will create model specific files of the form: model_\<model type\>_\<datetime\>.RData. These model specific files will be pointed to by a file called this_model.
 * Run create_level2_features.R. This will create data used for use in the Level 2 blending of Level 1 predictions to derive the overall prediction.
 * (Optional) Run create_submission.R to generate predictions from the Kaggle test data set.  These predictions can be submitted to Kaggle to baseline the specific model performance.
