@@ -4,6 +4,7 @@
 Data derived in these scripts are required for building models:
 * ./eda/determine_data_types.R
 * ./eda/extract_data_for_profiling.R
+* ./eda/boruta_feature_analysis2.Rmd
 * ./eda/extract_center_scale.R
 * ./eda/extract_factor_levels.R
 * ./edaextract_low_correlated_variables.R
@@ -11,7 +12,6 @@ Data derived in these scripts are required for building models:
 * ./munge/create_folds.R
 
 Note: Data created by these scripts have been added to the GitHub repository and can be found in the **data** sub-directory.
-
 
 ## Process for Building Level 0 Models
 * Each module in this directory is dependent on a variable called WORK.DIR. Ensure this variable is set to the directory that the module is contained in. For example, if module train_model.R is in the L0_gbm21 directory, then WORK.DIR <- "./src/L0_gbm21".
