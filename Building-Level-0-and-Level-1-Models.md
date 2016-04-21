@@ -21,7 +21,7 @@ Note: Data created by these scripts have been added to the GitHub repository and
 Modify the variable **PYTHON_COMMAND** in **./src/CommonFunctions.R** to point to the location of your Anaconda Python installation.
 
 ## Run-time Environment Consideration
-The models contained in this repo were developed and test on Mac OS 10.10.  To reduce processing time for training and generating predictions, R's parallel processing capabilities, as implemented in the doMC package, were used.  doMC is supported only on a UNIX/Linux operating system.  For Windows the processes should still run but only in single-thread mode.  It is possible to get parallel processing on Windows but it requires doSNOW package and some source code changes.
+The models contained in this repo were developed and test on Mac OS 10.10.  To reduce processing time for training and generating predictions, R's parallel processing capabilities, as implemented in the doMC package, were used.  doMC is supported only on a UNIX/Linux operating system.  For Windows the processes will run but only in single-thread mode.  It is possible to get parallel processing on Windows with the doSNOW package and minor source code changes.
 
 ## Process for Building Level 0 Models
 * Each module in this directory is dependent on a variable called WORK.DIR. Ensure this variable is set to the directory that the module is contained in. For example, if module train_model.R is in the L0_gbm21 directory, then `WORK.DIR <- ./src/L0_gbm21`.
