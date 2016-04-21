@@ -2,6 +2,7 @@
 
 ## Pre-requisites
 Data derived in these scripts are required for building models:
+
 | Script | Generated Data|
 --------------------------
 |./eda/determine_data_types.R| |
