@@ -31,7 +31,7 @@ Modify the variable **PYTHON_COMMAND** in **./src/CommonFunctions.R** to point t
 * (Optional) Run create_submission.R to generate predictions from the Kaggle test data set.  These predictions can be submitted to Kaggle to baseline the specific model performance.
 
 ## Sequence for Building the Overall Model
-These instructions assumes the current working directory is set to the root directory of this project, i.e., the directory that contains the *src*, *data*, *ede* sub-directories.  Further the Kaggle training and test data sets have been downloaded in the *data* sub-directory.
+These instructions assumes the current working directory is set to the root directory of this project, i.e., the directory that contains the **src**, **data**, **eda** sub-directories.  Further the Kaggle training and test data sets have been downloaded in the **data** sub-directory.
 
 ## Sequence To Train Level 0 and Level 1 Models and Create Predictions to be Submitted to Kaggle
 ### Level 0 Models
