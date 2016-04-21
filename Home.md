@@ -14,3 +14,8 @@
 |xgb21|All Features in raw format including synthetic features, Categorical represented as integers,numeric NA set to -999   |
 |xbg31|Features selected from expanded Boruta analysis, character attributes set as factor level numbers, set numeric NA to -999  |
 
+# Level 1 Models
+Features for this level are the predicted Class 1 probabilities from Level 0.
+
+# Level 2 Model
+Features for this level are the predicted Class 1 probabilities from Level 1.  Level 1 probabilities are combined via weighted geometric mean.  Weights were determined by trial and error.
