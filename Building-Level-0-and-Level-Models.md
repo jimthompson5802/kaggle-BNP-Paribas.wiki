@@ -12,5 +12,32 @@
 * Run create_level2_features.R. This will create data used for use in the Level 2 blending of Level 1 predictions to derive the overall prediction.
 * (Optional) Run create_submission.R to generate predictions from the Kaggle test data set.  These predictions can be submitted to Kaggle to baseline the specific model performance.
 
-## Recommended Sequence for building the overall model
-These instructions assumes the current working directory is set to the root directory of this project, i.e., the directory that contains the *src*, *data*, *ede* sub-directories.  Further the Kaggle training and test data sets have been downloaded in the *data* sub-directory
+## Sequence for Building the Overall Model
+These instructions assumes the current working directory is set to the root directory of this project, i.e., the directory that contains the *src*, *data*, *ede* sub-directories.  Further the Kaggle training and test data sets have been downloaded in the *data* sub-directory.
+
+## Sequence To build the Level 0 and Level 1 Models
+### Level 0 Models
+1. ./src/L0_gbm21/create_level1_features.R
+2. ./src/L0_gbm21/train_model.R
+3. ./src/L0_gbm41/create_level1_features.R
+4. ./src/L0_gbm41/train_model.R
+5. ./src/L0_xtc11/create_level1_features.R
+6. ./src/L0_xtc11/train_model.R
+7. ./src/L0_xtc21/create_level1_features.R
+8. ./src/L0_xtc21/train_model.R
+9. ./src/L0_xtc31/create_level1_features.R
+10. ./src/L0_xtc31/train_model.R
+11. ./src/L0_xtc51/create_level1_features.R
+12. ./src/L0_xtc51/train_model.R
+13. ./src/L0_xgb21/create_level1_features.R
+14. ./src/L0_xgb21/train_model.R
+15. ./src/L0_xgb31/create_level1_features.R
+16. ./src/L0_xgb31/train_model.R
+
+### Level 1 Models
+1. ./src/L1_nnet11/train_model.R
+2. ./src/L1_nnet11/create_submission.R
+1. ./src/L1_xgb11/train_model.R
+2. ./src/L1_xgb11/create_submission.R
+
+
