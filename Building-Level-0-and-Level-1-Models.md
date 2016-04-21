@@ -19,7 +19,7 @@ Note: Data created by these scripts have been added to the GitHub repository and
 Modify the variable **PYTHON_COMMAND** in **./src/CommonFunctions.R** to point to the location of your Anaconda Python installation.
 
 Some key required R packages:
-* [Boruta[(https://cran.r-project.org/web/packages/Boruta/index.html)
+* [Boruta](https://cran.r-project.org/web/packages/Boruta/index.html)
 * [caret](https://cran.r-project.org/web/packages/caret/index.html)
 * [data.table](https://cran.r-project.org/web/packages/data.table/index.html)
 * [xgboost](https://cran.r-project.org/web/packages/xgboost/index.html)
