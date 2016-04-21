@@ -20,3 +20,6 @@ Features for this level are the predicted Class 1 probabilities from Level 0.  T
 
 # Level 2 Model
 Features for this level are the predicted Class 1 probabilities from Level 1.  Level 1 probabilities are combined via weighted geometric mean.  Weights were determined by trial and error.
+
+# Model Building Process
+This [page](https://github.com/jimthompson5802/kaggle-BNP-Paribas/wiki/Building-Level-0-and-Level-1-Models) describes the steps required to build the model and make a submission to Kaggle.
