@@ -18,7 +18,7 @@ Note: Data created by these scripts have been added to the GitHub repository and
 
 Modify the variable **PYTHON_COMMAND** in **./src/CommonFunctions.R** to point to the location of your Anaconda Python installation.
 
-Note: **./src/CommonFunctions.R** contains R functions that transform the raw training or test data sets into the feature sets required in training or making predictions with Level 0 models.  These functions are named **prepL0\<unique identifier\>**.  Functions with the name **prepL1\<unique identifier\>** take predictions from the Level 0 models and formats these a features for Level 1 models.
+Note: **./src/CommonFunctions.R** contains R functions that transform the raw training or test data sets into the feature sets required in training or making predictions.  Functions named **prepL0\<unique identifier\>** generate features for Level 0 models.  Functions with the name **prepL1\<unique identifier\>** take predictions from the Level 0 models and formats these as features for Level 1 models.
 
 Some key required R packages:
 * [Boruta](https://cran.r-project.org/web/packages/Boruta/index.html)
