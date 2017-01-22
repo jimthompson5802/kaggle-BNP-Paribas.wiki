@@ -3,6 +3,11 @@
 ## Pre-requisites
 The Kaggle training and test data sets have been downloaded into the **data** sub-directory.
 
+Create training, calibration and test data sets with this script:
+./munge/create_train_calib_test.R 
+which will create this R data set
+./data/train_calib_test.RData
+
 Data derived in these scripts are required for building models
 
 | Script | Generated Data|
