@@ -8,6 +8,7 @@ Data derived in these scripts are required for building models
 | Script | Generated Data|
 |--------|---------------|
 | ./eda/determine_data_types.R|./data/attr_data_types.RData  |
+| ./eda/extract_data_for_profiling.R|./data/sample_data_for_eda.RData|
 | ./eda/boruta_feature_analysis2.Rmd|./data/boruta_feature_analysis2.RData|
 | ./eda/extract_center_scale_values.R|./data/center_scale_parms.RData |
 | ./eda/extract_factor_levels.R|./data/factor_levels.RData |
